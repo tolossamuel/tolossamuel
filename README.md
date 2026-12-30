@@ -1,71 +1,66 @@
-<p align="center">
-  <img src="assets/header.png"/>
-</p>
-<p align="center">
-   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=35&center=true&vCenter=true&width=450&duration=1500&pause=1000&lines=Samuel+Tolossa;Software+Engineer" width="auto" height="35"/>
-</p>
-<p align="center">
-  <img alt="Coding GIF" width="300" height="auto" src="assets/coding.gif"/>
-</p>
+<img src="assets/banner.svg" width="100%" alt="Samuel Tolossa, Python backend, DevOps and AI engineer">
 
-<h3 align="center">My Exprience</h3>
-<p align="center">
-   <img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=%237E3ACE&size=35&center=true&vCenter=true&width=450&duration=1500&pause=1000&lines=Mobile+Developer;Machine+Learning;Data+Science" width="auto" height="35"/>
-</p>
+I build Python backends and AI features, and I run them in production. I'm a Senior DevOps Engineer at Safaricom Ethiopia, working on a large PostgreSQL migration, and I take freelance work on Upwork.
 
-<p align="center">Currently learning - Data Science and Machine Learning</p>
-<p align="center">Currently working on - Mobile Developer</p>
+**[Hire me on Upwork](https://www.upwork.com/freelancers/~01f796f7b029c403f2)** · [LinkedIn](https://www.linkedin.com/in/samuel-tolossa-048938238/) · [LeetCode](https://leetcode.com/samuel_tole/) · [Email](mailto:tolossamuel1@gmail.com)
 
-<h3 align="center">Programming Language</h3>
-<p align="center">
-  <a href="https://github.com/samarjit-sahoo/Python_Practice.git" target="_blank">
-    <img align="center" src="assets/python.png" alt="Python" height="65" width="65" />
-  </a>
-  <a href="https://github.com/samarjit-sahoo/Python_Practice.git" target="_blank">
-    <img align="center" src="assets/image.png" alt="Python" height="65" width="65" />
-  </a>
-  <a href="https://github.com/samarjit-sahoo/Python_Practice.git" target="_blank">
-    <img align="center" src="assets/dart.png" alt="Python" height="65" width="65" />
-  </a>
-  <a href="https://github.com/samarjit-sahoo/Python_Practice.git" target="_blank">
-    <img align="center" src="assets/mysql3.png" alt="Python" height="65" width="65" />
-  </a>
+## Experience
+
+| Role | Where | When |
+|---|---|---|
+| **Senior DevOps Engineer** | Safaricom Ethiopia, on contract via Exceed IT Systems | Nov 2026 – now |
+| **Freelance Software and AI Engineer** | Upwork, remote | Sep 2024 – now |
+| **Software Engineer Intern, Team Lead** | Eskalate, Addis Ababa | Jul 2024 – Oct 2024 |
+| **AI / ML Engineering Intern** | iCog Labs, Addis Ababa | Jan 2024 – Jun 2024 |
+
+## Selected work
+
+<p>
+  <img src="assets/work-nutrition.svg" width="390" alt="EthioNutrition search: Nutrition data merged with USDA data, then searchable by meaning. FastAPI, PostgreSQL, Qdrant. 74,175 records.">
+  <img src="assets/work-phonefarm.svg" width="390" alt="PhoneFarmBox / MobiRent: One Python service runs them all for remote eSIM tests, and restarts itself on failure. Python, ADB, Android. 20 phones.">
+  <img src="assets/work-smartfarmer.svg" width="390" alt="SmartFarmer AI: Reads a picture of a crop and returns a structured diagnosis. FastAPI, Gemini, Docker. Photo to answer.">
+  <img src="assets/work-p2p.svg" width="390" alt="Ethio P2P: A Telegram bot with one-time-code login and ID verification. Python, Telegram API. P2P trading.">
 </p>
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tolossamuel&hide_border=true&no-bg=true&no-frame=true&layout=compact&theme=transparent&hide=html,css,jupyter%20notebook,pug,jinja" alt="Top Languages"/>
+## Open code
+
+<p>
+  <a href="https://github.com/tolossamuel/evidence-desk"><img src="assets/card-evidence-desk.svg" width="390" alt="Evidence Desk: checks a job post against my public code and links proof for each skill. TypeScript."></a>
+  <a href="https://github.com/tolossamuel/Tourist_recommend_system"><img src="assets/card-recommender.svg" width="390" alt="Ethiopia trip recommender: describe a trip, get places to go. A good answer comes first in 83% of test questions. Python, FastAPI."></a>
+  <a href="https://github.com/tolossamuel/E-Commerce-App"><img src="assets/card-ecommerce.svg" width="390" alt="Flutter shopping app: product details, wishlist and cart, built with Clean Architecture and BLoC. Dart, Flutter."></a>
+  <a href="https://github.com/tolossamuel/Codology"><img src="assets/card-codology.svg" width="390" alt="Codology: school portal with student profiles, online exams and AI study help. TypeScript, Python."></a>
 </p>
 
-<p align="center">
-  <img alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=tolossamuel&hide_border=true&theme=transparent" /> 
+Try it live: [Evidence Desk](https://evidence-desk-sepia.vercel.app)
+
+## Skills
+
+<p>
+  <img src="assets/skill-python.svg" width="104" alt="Python">
+  <img src="assets/skill-fastapi.svg" width="104" alt="FastAPI">
+  <img src="assets/skill-django.svg" width="104" alt="Django">
+  <img src="assets/skill-postgresql.svg" width="104" alt="PostgreSQL">
+  <img src="assets/skill-redis.svg" width="104" alt="Redis">
+  <img src="assets/skill-mongodb.svg" width="104" alt="MongoDB">
+  <img src="assets/skill-docker.svg" width="104" alt="Docker">
+  <img src="assets/skill-linux.svg" width="104" alt="Linux">
+  <img src="assets/skill-nginx.svg" width="104" alt="Nginx">
+  <img src="assets/skill-googlecloud.svg" width="104" alt="Google Cloud">
+  <img src="assets/skill-digitalocean.svg" width="104" alt="DigitalOcean">
+  <img src="assets/skill-googlegemini.svg" width="104" alt="Gemini">
+  <img src="assets/skill-typescript.svg" width="104" alt="TypeScript">
+  <img src="assets/skill-flutter.svg" width="104" alt="Flutter">
 </p>
 
-<!--Trophy-->
+- **Backend:** Python, FastAPI, Django, REST APIs, PostgreSQL, Redis, MySQL, MongoDB
+- **DevOps and cloud:** Docker, Linux, Nginx, CI/CD, AWS, GCP, Azure, DigitalOcean
+- **AI:** RAG, agents, embeddings and vector search, Gemini API, Vertex AI, Qdrant, Chroma, Pinecone
+- **Also:** TypeScript, Flutter, SQL, C++, Java
 
-<div align=center>
-  <img src="https://github-profile-trophy.vercel.app/?username=tolossamuel&no-bg=true&no-frame=true&row=2&column=3"/>
-</div>
+## Education and problem solving
 
-<div align="center">
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=tolossamuel&theme=transparent" height="180em" alt="Stats"/>
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tolossamuel&theme=transparent&exclude=html,CSS,Jupyter%20Notebook" height="180em" alt="Most Commits Languages"/>
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tolossamuel&theme=transparent&exclude=html,CSS,Jupyter%20Notebook" height="180em" alt="Most Repo Languages"/>
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tolossamuel&theme=transparent&utcOffset=5.30" height="180em" alt="Time Graph"/>
-  <img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tolossamuel&theme=transparent" height="180em" alt="Commitments"/>
-</div>
+- B.S. in Software Engineering, Adama Science and Technology University, 2021 – 2026
+- Software Engineering Fellow at A2SV (Africa to Silicon Valley), with 1,600+ algorithm problems solved
+- ACPC regional finalist, and quarter-finalist among 600+ teams in the A2SV AI Hackathon 2024
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=transparent" alt="Random Dev Quote" />
-</p>
-
-<h3 align="center">Connect with Me</h3>
-<p align="center">
-  <a href="tolossamuel1@gmail.com" target="_blank">
-    <img align="center" src="assets/gmail.png" alt="mail" height="50" width="55" />
-  </a>
-     
-  <a href="https://www.linkedin.com/in/samuel-tolossa-048938238/" target="_blank">
-    <img align="center" src="assets/linkedin.png" alt="linkedin" height="60" width="60" />
-  </a>
-</p>
-<p align="right"><a href="#top"><img src="https://img.shields.io/static/v1?label&message=Go+to+Top&color=0b6ab3&style=flat&logo" alt="Go to Top" /></a></p>
+<img src="assets/footer.svg" width="100%" alt="">
